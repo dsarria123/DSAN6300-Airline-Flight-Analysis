@@ -1,0 +1,113 @@
+
+---
+title: "Airline Flight Analysis"
+author: "Diego Sarria"
+format: html
+---
+
+## Introduction
+
+This project looks at airline delays, flight activity, and cancellations using data from April 2024. The goal is to understand which airlines experience the biggest delays, which days have the most flights, and why flights get cancelled.
+
+```{r}
+#| message: false
+#| warning: false
+
+library(tidyverse)
+library(scales)
+
+problem1 <- read_csv("HW4_Problem1_Diego_Sarria_das412.csv",
+                     show_col_types = FALSE)
+
+problem3 <- read_csv("HW4_Problem3_Diego_Sarria_das412.csv",
+                     show_col_types = FALSE)
+
+problem6 <- read_csv("HW4_Problem6_Diego_Sarria_das412.csv",
+                     show_col_types = FALSE)
+```
+
+## 1. Which airlines have the biggest delays?
+
+This chart shows the maximum departure delay recorded for each airline. Some airlines have experienced much larger delays than others. This shows how different the flight experience can be depending on the airline.
+
+```{r}
+#| message: false
+#| warning: false
+
+problem1 %>%
+  ggplot(aes(x = reorder(airline_name, max_delay),
+             y = max_delay)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  labs(
+    title = "Maximum Departure Delay by Airline",
+    x = "Airline",
+    y = "Delay in Minutes"
+  ) +
+  theme_minimal()
+```
+
+The largest recorded delay was **3,348 minutes**, for American Airlines. This shows how severe delays can become.
+
+## 2. Which days have the most flights?
+
+This chart compares the number of flights on each day of the week. Flight activity is not the same every day.
+
+```{r}
+#| message: false
+#| warning: false
+
+problem3 %>%
+  ggplot(aes(x = reorder(Day_Name, -numflights),
+             y = numflights)) +
+  geom_col(fill = "darkseagreen") +
+  labs(
+    title = "Number of Flights by Day",
+    x = "Day of the Week",
+    y = "Number of Flights"
+  ) +
+  theme_minimal()
+```
+
+Monday has the most flights, with **101,307 flights**, while Saturday has the fewest, with **69,560 flights**. This suggests that airlines and airports handle different levels of activity depending on the day.
+
+## 3. Why are flights cancelled?
+
+This chart shows the cancellation reasons reported as the most frequent reason at each airport. The cancellation codes represent carrier issues, weather, national air system issues, and security.
+
+```{r}
+#| message: false
+#| warning: false
+
+problem6 %>%
+  mutate(
+    reason = recode(
+      most_frequent_reason,
+      "A" = "Carrier",
+      "B" = "Weather",
+      "C" = "National Air System",
+      "D" = "Security"
+    )
+  ) %>%
+  group_by(reason) %>%
+  summarise(
+    cancellations = sum(total_cancellations, na.rm = TRUE)
+  ) %>%
+  ggplot(aes(x = reorder(reason, -cancellations),
+             y = cancellations)) +
+  geom_col(fill = "coral") +
+  labs(
+    title = "Flight Cancellations by Reason",
+    x = "Reason",
+    y = "Number of Cancellations"
+  ) +
+  theme_minimal()
+```
+
+Weather is the most common cancellation reason in these airport-level results. This shows that flight disruptions are not always caused by airlines themselves. External factors can also have a major impact.
+
+## Conclusion
+
+Overall, the data shows that flight delays and cancellations vary across airlines and airports. American Airlines had the largest recorded departure delay, Monday had the highest flight volume, and weather was the most common cancellation reason in the airport-level results.
+
+These findings show why it is important for airlines to manage delays, prepare for changing flight demand, and plan for unexpected weather conditions.

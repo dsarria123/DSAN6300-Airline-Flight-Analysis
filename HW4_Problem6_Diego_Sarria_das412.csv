@@ -1,0 +1,249 @@
+airport_name,most_frequent_reason,total_cancellations
+"Abilene, TX: Abilene Regional",C,2
+"Adak Island, AK: Adak",B,1
+"Aguadilla, PR: Rafael Hernandez",C,1
+"Akron, OH: Akron-Canton Regional",A,1
+"Albany, NY: Albany International",B,1
+"Albuquerque, NM: Albuquerque International Sunport",B,7
+"Alexandria, LA: Alexandria International",B,3
+"Allentown/Bethlehem/Easton, PA: Lehigh Valley International",B,1
+"Allentown/Bethlehem/Easton, PA: Lehigh Valley International",C,1
+"Alpena, MI: Alpena County Regional",B,1
+"Amarillo, TX: Rick Husband Amarillo International",C,4
+"Anchorage, AK: Ted Stevens Anchorage International",B,10
+"Appleton, WI: Appleton International",B,5
+"Asheville, NC: Asheville Regional",B,3
+"Aspen, CO: Aspen Pitkin County Sardy Field",B,32
+"Atlanta, GA: Hartsfield-Jackson Atlanta International",B,38
+"Atlantic City, NJ: Atlantic City International",A,1
+"Atlantic City, NJ: Atlantic City International",B,1
+"Augusta, GA: Augusta Regional at Bush Field",C,1
+"Austin, TX: Austin - Bergstrom International",B,21
+"Bakersfield, CA: Meadows Field",B,1
+"Baltimore, MD: Baltimore/Washington International Thurgood Marshall",B,25
+"Bangor, ME: Bangor International",B,2
+"Baton Rouge, LA: Baton Rouge Metropolitan/Ryan Field",B,4
+"Beaumont/Port Arthur, TX: Jack Brooks Regional",B,2
+"Bellingham, WA: Bellingham International",A,2
+"Bend/Redmond, OR: Roberts Field",A,2
+"Bethel, AK: Bethel Airport",B,1
+"Billings, MT: Billings Logan International",C,1
+"Billings, MT: Billings Logan International",A,1
+"Birmingham, AL: Birmingham-Shuttlesworth International",B,5
+"Bismarck/Mandan, ND: Bismarck Municipal",B,1
+"Bloomington/Normal, IL: Central Il Regional Airport at Bloomington",C,2
+"Boston, MA: Logan International",B,70
+"Bozeman, MT: Bozeman Yellowstone International",B,2
+"Bristol/Johnson City/Kingsport, TN: Tri Cities",C,1
+"Brownsville, TX: Brownsville South Padre Island International",C,2
+"Buffalo, NY: Buffalo Niagara International",B,5
+"Buffalo, NY: Buffalo Niagara International",C,5
+"Burbank, CA: Bob Hope",A,7
+"Burlington, VT: Burlington International",B,5
+"CONCORD, NC: Concord Padgett Regional",C,2
+"Cedar Rapids/Iowa City, IA: The Eastern Iowa",B,2
+"Champaign/Urbana, IL: University of Illinois/Willard",C,1
+"Charleston, SC: Charleston AFB/International",B,7
+"Charlotte Amalie, VI: Cyril E King",A,4
+"Charlotte, NC: Charlotte Douglas International",B,67
+"Charlottesville, VA: Charlottesville Albemarle",B,2
+"Chattanooga, TN: Lovell Field",C,4
+"Cheyenne, WY: Cheyenne Regional/Jerry Olson Field",B,1
+"Chicago, IL: Chicago Midway International",A,7
+"Chicago, IL: Chicago O'Hare International",B,53
+"Christiansted, VI: Henry E. Rohlsen",C,1
+"Christiansted, VI: Henry E. Rohlsen",B,1
+"Cincinnati, OH: Cincinnati/Northern Kentucky International",B,11
+"Cleveland, OH: Cleveland-Hopkins International",A,14
+"College Station/Bryan, TX: Easterwood Field",B,2
+"College Station/Bryan, TX: Easterwood Field",C,2
+"Colorado Springs, CO: City of Colorado Springs Municipal",B,5
+"Columbia, MO: Columbia Regional",C,1
+"Columbia, SC: Columbia Metropolitan",B,2
+"Columbus, OH: John Glenn Columbus International",B,7
+"Columbus, OH: Rickenbacker International",C,1
+"Cordova, AK: Merle K Mudhole Smith",A,1
+"Cordova, AK: Merle K Mudhole Smith",B,1
+"Corpus Christi, TX: Corpus Christi International",C,5
+"Dallas, TX: Dallas Love Field",B,45
+"Dallas/Fort Worth, TX: Dallas/Fort Worth International",B,420
+"Dayton, OH: James M Cox/Dayton International",B,3
+"Daytona Beach, FL: Daytona Beach International",B,2
+"Deadhorse, AK: Deadhorse Airport",B,1
+"Deadhorse, AK: Deadhorse Airport",A,1
+"Denver, CO: Denver International",B,55
+"Des Moines, IA: Des Moines International",B,6
+"Detroit, MI: Detroit Metro Wayne County",B,36
+"Durango, CO: Durango La Plata County",B,2
+"Eagle, CO: Eagle County Regional",A,1
+"Eagle, CO: Eagle County Regional",C,1
+"El Paso, TX: El Paso International",B,6
+"Escanaba, MI: Delta County",A,1
+"Evansville, IN: Evansville Regional",C,2
+"Fairbanks, AK: Fairbanks International",A,4
+"Fargo, ND: Hector International",B,1
+"Fargo, ND: Hector International",A,1
+"Fayetteville, AR: Northwest Arkansas Regional",B,5
+"Flagstaff, AZ: Flagstaff Pulliam",B,1
+"Flint, MI: Bishop International",C,1
+"Fort Lauderdale, FL: Fort Lauderdale-Hollywood International",B,46
+"Fort Myers, FL: Southwest Florida International",B,26
+"Fort Smith, AR: Fort Smith Regional",B,3
+"Fort Wayne, IN: Fort Wayne International",B,2
+"Fresno, CA: Fresno Yosemite International",B,4
+"Gainesville, FL: Gainesville Regional",B,2
+"Garden City, KS: Garden City Regional",C,1
+"Gillette, WY: Gillette Campbell County",B,1
+"Grand Island, NE: Central Nebraska Regional",B,2
+"Grand Junction, CO: Grand Junction Regional",B,3
+"Grand Rapids, MI: Gerald R. Ford International",B,2
+"Green Bay, WI: Green Bay Austin Straubel International",B,7
+"Greensboro/High Point, NC: Piedmont Triad International",B,5
+"Greer, SC: Greenville-Spartanburg International",B,4
+"Gulfport/Biloxi, MS: Gulfport-Biloxi International",B,3
+"Hagerstown, MD: Hagerstown Regional-Richard A. Henson Field",A,1
+"Hancock/Houghton, MI: Houghton County Memorial",B,3
+"Harlingen/San Benito, TX: Valley International",C,3
+"Harrisburg, PA: Harrisburg International",B,1
+"Harrisburg, PA: Harrisburg International",C,1
+"Hartford, CT: Bradley International",B,4
+"Hays, KS: Hays Regional",B,1
+"Hilo, HI: Hilo International",A,1
+"Hilton Head, SC: Hilton Head Airport",B,1
+"Honolulu, HI: Daniel K Inouye International",A,44
+"Houston, TX: George Bush Intercontinental/Houston",A,17
+"Houston, TX: George Bush Intercontinental/Houston",B,17
+"Houston, TX: William P Hobby",B,10
+"Huntsville, AL: Huntsville International-Carl T Jones Field",B,4
+"Indianapolis, IN: Indianapolis International",B,17
+"Islip, NY: Long Island MacArthur",B,5
+"Jackson, WY: Jackson Hole",B,1
+"Jackson/Vicksburg, MS: Jackson Medgar Wiley Evers International",B,4
+"Jacksonville, FL: Jacksonville International",B,9
+"Juneau, AK: Juneau International",A,6
+"Kahului, HI: Kahului Airport",A,18
+"Kalispell, MT: Glacier Park International",A,1
+"Kansas City, MO: Kansas City International",B,14
+"Ketchikan, AK: Ketchikan International",A,2
+"Key West, FL: Key West International",B,6
+"Killeen, TX: Robert Gray AAF",B,5
+"Knoxville, TN: McGhee Tyson",B,5
+"Kodiak, AK: Kodiak Airport",B,1
+"Kodiak, AK: Kodiak Airport",A,1
+"Kona, HI: Ellison Onizuka Kona International at Keahole",A,11
+"Kotzebue, AK: Ralph Wien Memorial",B,4
+"Lafayette, LA: Lafayette Regional Paul Fournet Field",B,2
+"Lake Charles, LA: Lake Charles Regional",B,5
+"Lansing, MI: Capital Region International",B,1
+"Laramie, WY: Laramie Regional",B,2
+"Laredo, TX: Laredo International",C,4
+"Las Vegas, NV: McCarran International",A,26
+"Lawton/Fort Sill, OK: Lawton-Fort Sill Regional",B,6
+"Lexington, KY: Blue Grass",B,5
+"Lihue, HI: Lihue Airport",A,14
+"Little Rock, AR: Bill and Hillary Clinton Nat Adams Field",B,9
+"Long Beach, CA: Long Beach Airport",B,3
+"Los Angeles, CA: Los Angeles International",A,26
+"Louisville, KY: Louisville Muhammad Ali International",B,8
+"Lubbock, TX: Lubbock Preston Smith International",C,3
+"Madison, WI: Dane County Regional-Truax Field",B,7
+"Manchester, NH: Manchester-Boston Regional",B,5
+"Manhattan/Ft. Riley, KS: Manhattan Regional",C,1
+"Marquette, MI: Sawyer International",B,2
+"Mason City, IA: Mason City Municipal",A,1
+"Medford, OR: Rogue Valley International - Medford",A,1
+"Melbourne, FL: Melbourne International",B,1
+"Memphis, TN: Memphis International",B,8
+"Miami, FL: Miami International",B,50
+"Midland/Odessa, TX: Midland International Air and Space Port",A,5
+"Milwaukee, WI: General Mitchell International",B,8
+"Minneapolis, MN: Minneapolis-St Paul International",B,14
+"Mission/McAllen/Edinburg, TX: McAllen Miller International",B,3
+"Mobile, AL: Mobile Regional",C,2
+"Moline, IL: Quad City International",C,1
+"Monroe, LA: Monroe Regional",B,2
+"Monterey, CA: Monterey Regional",B,1
+"Montgomery, AL: Montgomery Regional",B,4
+"Montrose/Delta, CO: Montrose Regional",C,1
+"Myrtle Beach, SC: Myrtle Beach International",B,6
+"Nashville, TN: Nashville International",B,18
+"New Orleans, LA: Louis Armstrong New Orleans International",B,25
+"New York, NY: John F. Kennedy International",C,45
+"New York, NY: LaGuardia",B,94
+"Newark, NJ: Newark Liberty International",B,80
+"Nome, AK: Nome Airport",B,2
+"Norfolk, VA: Norfolk International",B,10
+"Oakland, CA: Metropolitan Oakland International",A,12
+"Oklahoma City, OK: Will Rogers World",B,13
+"Omaha, NE: Eppley Airfield",B,5
+"Ontario, CA: Ontario International",B,8
+"Orlando, FL: Orlando International",B,100
+"Palm Springs, CA: Palm Springs International",B,10
+"Panama City, FL: Northwest Florida Beaches International",B,4
+"Pensacola, FL: Pensacola International",B,11
+"Peoria, IL: General Downing - Peoria International",C,1
+"Philadelphia, PA: Philadelphia International",B,31
+"Phoenix, AZ: Phoenix Sky Harbor International",A,27
+"Pittsburgh, PA: Pittsburgh International",B,13
+"Plattsburgh, NY: Plattsburgh International",C,1
+"Ponce, PR: Mercedita",B,1
+"Portland, ME: Portland International Jetport",B,13
+"Portland, OR: Portland International",A,10
+"Portsmouth, NH: Portsmouth International at Pease",C,1
+"Providence, RI: Theodore Francis Green State",A,3
+"Raleigh/Durham, NC: Raleigh-Durham International",B,15
+"Reno, NV: Reno/Tahoe International",A,2
+"Richmond, VA: Richmond International",B,7
+"Roanoke, VA: Roanoke Blacksburg Regional Woodrum Field",C,1
+"Rochester, NY: Greater Rochester International",A,4
+"Rochester, NY: Greater Rochester International",C,4
+"Roswell, NM: Roswell International Air Center",C,1
+"Sacramento, CA: Sacramento International",B,6
+"Sacramento, CA: Sacramento International",A,6
+"Salina, KS: Salina Regional",B,1
+"Salt Lake City, UT: Salt Lake City International",A,8
+"San Angelo, TX: San Angelo Regional/Mathis Field",C,2
+"San Antonio, TX: San Antonio International",B,14
+"San Diego, CA: San Diego International",A,19
+"San Francisco, CA: San Francisco International",B,42
+"San Jose, CA: Norman Y. Mineta San Jose International",A,10
+"San Juan, PR: Luis Munoz Marin International",A,17
+"San Luis Obispo, CA: San Luis County Regional",B,5
+"Sanford, FL: Orlando Sanford International",C,9
+"Santa Ana, CA: John Wayne Airport-Orange County",B,9
+"Santa Barbara, CA: Santa Barbara Municipal",B,12
+"Santa Fe, NM: Santa Fe Municipal",B,3
+"Sarasota/Bradenton, FL: Sarasota/Bradenton International",B,12
+"Savannah, GA: Savannah/Hilton Head International",B,5
+"Scottsbluff, NE: Western Neb. Regional/William B. Heilig Field",B,2
+"Seattle, WA: Seattle/Tacoma International",A,18
+"Shreveport, LA: Shreveport Regional",B,9
+"Sioux Falls, SD: Joe Foss Field",B,2
+"Sitka, AK: Sitka Rocky Gutierrez",A,1
+"South Bend, IN: South Bend International",B,3
+"Spokane, WA: Spokane International",A,5
+"Springfield, MO: Springfield-Branson National",C,5
+"St. Louis, MO: St Louis Lambert International",B,18
+"St. Petersburg, FL: St Pete Clearwater International",C,4
+"Stillwater, OK: Stillwater Regional",C,1
+"Syracuse, NY: Syracuse Hancock International",A,3
+"Tallahassee, FL: Tallahassee International",B,3
+"Tampa, FL: Tampa International",B,64
+"Texarkana, AR: Texarkana Regional-Webb Field",C,1
+"Trenton, NJ: Trenton Mercer",A,1
+"Tucson, AZ: Tucson International",B,7
+"Tulsa, OK: Tulsa International",B,12
+"Tyler, TX: Tyler Pounds Regional",B,3
+"Valparaiso, FL: Eglin AFB Destin Fort Walton Beach",B,3
+"Waco, TX: Waco Regional",B,3
+"Washington, DC: Ronald Reagan Washington National",B,54
+"Washington, DC: Washington Dulles International",C,8
+"West Palm Beach/Palm Beach, FL: Palm Beach International",B,14
+"White Plains, NY: Westchester County",B,18
+"Wichita Falls, TX: Sheppard AFB/Wichita Falls Municipal",B,1
+"Wichita, KS: Wichita Dwight D Eisenhower National",B,7
+"Wilmington, NC: Wilmington International",C,2
+"Worcester, MA: Worcester Regional",B,4
+"Wrangell, AK: Wrangell Airport",A,1
+"Yakutat, AK: Yakutat Airport",A,3
+"Yuma, AZ: Yuma MCAS/Yuma International",B,1
